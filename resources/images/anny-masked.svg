@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+  <!-- shoulders -->
+  <path fill="#f8fafc" d="M5 27c.8-5.2 4.8-8.5 11-8.5s10.2 3.3 11 8.5V30H5v-3Z"/>
+  <!-- hood -->
+  <path fill="#f1f5f9" d="M3 19.5C3 11 8.5 4 16 4s13 7 13 15.5V21H3v-1.5Z"/>
+  <path fill="#94a3b8" fill-opacity=".35" d="M7 19.5c1-5 4.5-8.5 9-8.5s8 3.5 9 8.5H7Z"/>
+  <!-- face -->
+  <ellipse cx="16" cy="15.5" rx="6" ry="7" fill="#e2e8f0"/>
+  <!-- domino mask -->
+  <path fill="#0f172a" d="M9.25 12.75h13.5c.28 1.85-.35 3.65-1.7 4.7a6.2 6.2 0 0 1-5.05 1.05 6.2 6.2 0 0 1-5.05-1.05c-1.35-1.05-1.98-2.85-1.7-4.7Z"/>
+  <!-- eye openings -->
+  <ellipse cx="12.25" cy="14.25" rx="1.85" ry="1.45" fill="#e2e8f0"/>
+  <ellipse cx="19.75" cy="14.25" rx="1.85" ry="1.45" fill="#e2e8f0"/>
+</svg>
